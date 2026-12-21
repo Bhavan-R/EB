@@ -1,0 +1,96 @@
+export const COMPLAINT_CATEGORIES = [
+  'Power outage',
+  'Transformer failure',
+  'Broken electricity pole',
+  'Exposed live wire',
+  'Fallen tree on electrical lines',
+  'Voltage fluctuation',
+  'Damaged electrical equipment',
+  'Other',
+];
+
+export const COMPLAINT_STATUSES = [
+  'Submitted',
+  'Under Review',
+  'Assigned',
+  'In Progress',
+  'Resolved',
+  'Closed',
+  'Rejected',
+];
+
+export const PRIORITY_META = {
+  0: {
+    label: 'P0 · Emergency',
+    short: 'P0',
+    bg: 'bg-red-50',
+    text: 'text-red-700',
+    border: 'border-red-200',
+    dot: 'bg-red-600',
+    hex: '#dc2626',
+    desc: 'Immediate safety emergency — human verification required',
+  },
+  1: {
+    label: 'P1 · Critical',
+    short: 'P1',
+    bg: 'bg-amber-50',
+    text: 'text-amber-800',
+    border: 'border-amber-200',
+    dot: 'bg-amber-500',
+    hex: '#d97706',
+    desc: 'Critical infrastructure fault',
+  },
+  2: {
+    label: 'P2 · High',
+    short: 'P2',
+    bg: 'bg-blue-50',
+    text: 'text-blue-700',
+    border: 'border-blue-200',
+    dot: 'bg-blue-600',
+    hex: '#2563eb',
+    desc: 'High priority outage or damaged equipment',
+  },
+  3: {
+    label: 'P3 · Normal',
+    short: 'P3',
+    bg: 'bg-slate-100',
+    text: 'text-slate-700',
+    border: 'border-slate-200',
+    dot: 'bg-slate-500',
+    hex: '#64748b',
+    desc: 'Standard consumer grievance',
+  },
+};
+
+export const STATUS_META = {
+  Submitted: { bg: 'bg-slate-100', text: 'text-slate-700', border: 'border-slate-200' },
+  'Under Review': { bg: 'bg-indigo-50', text: 'text-indigo-700', border: 'border-indigo-200' },
+  Assigned: { bg: 'bg-blue-50', text: 'text-blue-700', border: 'border-blue-200' },
+  'In Progress': { bg: 'bg-amber-50', text: 'text-amber-800', border: 'border-amber-200' },
+  Resolved: { bg: 'bg-emerald-50', text: 'text-emerald-700', border: 'border-emerald-200' },
+  Closed: { bg: 'bg-navy-50', text: 'text-navy-700', border: 'border-navy-200' },
+  Rejected: { bg: 'bg-red-50', text: 'text-red-700', border: 'border-red-200' },
+};
+
+export const ODISHA_DISTRICTS = [
+  'Khordha',
+  'Cuttack',
+  'Puri',
+  'Ganjam',
+  'Sambalpur',
+  'Sundargarh',
+  'Balasore',
+  'Mayurbhanj',
+  'Bhadrak',
+  'Jajpur',
+  'Kendrapara',
+  'Jagatsinghpur',
+  'Nayagarh',
+  'Angul',
+  'Dhenkanal',
+  'Koraput',
+  'Kalahandi',
+  'Bolangir',
+  'Bargarh',
+  'Jharsuguda',
+];
